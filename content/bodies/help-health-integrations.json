@@ -52,8 +52,9 @@
     {
       "title": "Live vs Later",
       "paras": [
-        "Live means Connect works today (Polar needs Polar Flow AccessLink; Apple Health needs the iPhone app).",
-        "Later means we are not pretending. Garmin needs their developer program. WHOOP, Withings, Fitbit, and Android Health Connect are not wired yet."
+        "Apple Health connects in the iPhone app. Health Connect connects in the Android app. Polar connects when AccessLink is configured.",
+        "Oura, Strava, and Google Fit keep working for a person who is already connected. A new connection stays closed. Google stopped new Fit API sign-ups in 2024.",
+        "Later means we are not pretending. Garmin, WHOOP, Withings, and Fitbit are not open."
       ]
     },
     {
