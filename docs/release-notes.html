@@ -18,19 +18,19 @@
     <meta name="twitter:description" content="What shipped recently in kCal Buddy — public highlights." />
     <meta name="twitter:image" content="https://help.kcal.lol/assets/brand/kcal-buddy-192.png" />
     <meta name="kcal:docs-version" content="1.1.0-phase2" />
-    <meta name="kcal:app-version" content="0.8.233" />
+    <meta name="kcal:app-version" content="0.8.245" />
     <meta name="kcal:updated" content="2026-09-04" />
-    <meta name="kcal:asset-ver" content="1.1.0-phase2-mx6ltzn1" />
+    <meta name="kcal:asset-ver" content="1.1.0-phase2-mx8u9mbt" />
     <meta http-equiv="Cache-Control" content="no-cache, max-age=0, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <link rel="icon" href="../assets/brand/kcal-mark-64.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@450;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../css/tokens.css?v=1.1.0-phase2-mx6ltzn1" />
-    <link rel="stylesheet" href="../css/shell.css?v=1.1.0-phase2-mx6ltzn1" />
-    <link rel="stylesheet" href="../css/help.css?v=1.1.0-phase2-mx6ltzn1" />
-    <link rel="stylesheet" href="../css/academy.css?v=1.1.0-phase2-mx6ltzn1" />
+    <link rel="stylesheet" href="../css/tokens.css?v=1.1.0-phase2-mx8u9mbt" />
+    <link rel="stylesheet" href="../css/shell.css?v=1.1.0-phase2-mx8u9mbt" />
+    <link rel="stylesheet" href="../css/help.css?v=1.1.0-phase2-mx8u9mbt" />
+    <link rel="stylesheet" href="../css/academy.css?v=1.1.0-phase2-mx8u9mbt" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://help.kcal.lol/#website","name":"kCal Buddy Help Platform","url":"https://help.kcal.lol","publisher":{"@id":"https://help.kcal.lol/#org"},"potentialAction":{"@type":"SearchAction","target":"https://help.kcal.lol/help/index.html?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://help.kcal.lol/#org","name":"kiwicustom GmbH","url":"https://kcal.lol","logo":"https://help.kcal.lol/assets/brand/kcal-mark-64.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://help.kcal.lol/index.html"},{"@type":"ListItem","position":2,"name":"Release Notes","item":"https://help.kcal.lol/docs/release-notes.html"}]}]}</script>
   </head>
   <body data-pillar="docs" data-page-id="release-notes">
@@ -56,18 +56,93 @@
         <p class="release-card__detail-label">Patch notes (this era)</p>
         <div class="release-patches">
           <details class="release-patch" open>
-            <summary><strong>v0.8.233</strong> <span class="release-patch__date">2026-12-02</span></summary>
+            <summary><strong>v0.8.245</strong> <span class="release-patch__date">2026-12-04</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Android Activity → Sync all includes connected Health Connect (including Health Connect–only diaries) and refreshes Home Steps Today after upload.</li>
+              <li>At five trusted devices, PIN-approve of a new browser drops the oldest and stays at five. Show the device list with last-active times in English, German and Finnish.</li>
             </ul>
           </details>
           <details class="release-patch" open>
+            <summary><strong>v0.8.244</strong> <span class="release-patch__date">2026-12-04</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Enforce the five-device limit when an approved pairing completes. Let users retry after freeing a slot.</li>
+              <li>Bind the Garmin pairing-code placeholder as a language-neutral format.</li>
+            </ul>
+          </details>
+          <details class="release-patch" open>
+            <summary><strong>v0.8.243</strong> <span class="release-patch__date">2026-12-04</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Make browser sign-out complete through the hosted database and show a retryable message when it fails.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.242</strong> <span class="release-patch__date">2026-12-04</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Make the Home dial respond to consecutive taps, show pressed feedback on date arrows and the footer, and render cached Foodiary entries while saved foods and activity load.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.241</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Fix removing a trusted device on hosted accounts and explain how to free a slot in English, German and Finnish.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.240</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>The iPhone Home Screen and app permission prompts show the KCAL.LOL app name.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.239</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Garmin Watch settings guide you through PIN unlock before requesting a fresh pairing code.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.238</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Paired Garmin TITANIUM faces receive the daily energy budget and logged protein and fiber from the account diary.</li>
+              <li>The KCAL.LOL profile can save an optional daily fiber goal that syncs to paired watches.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.237</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>The paired Garmin watch face can request weight and logged calorie trends for the previous 21 completed diary dates. Missing dates remain blank.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.236</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Garmin watch pilot pairing and a 250 mL Foodiary water action. The beta API keeps public signup closed.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.235</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Calendar-based Personal Burning Rate, conservative onboarding/Method targets, logged-only Burn and Fuel Gauge, and Oura contributor scores kept separate from measured BPM.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.234</strong> <span class="release-patch__date">2026-12-03</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Default-closed public signup: new account create/verify/finish stay closed unless KCAL_PUBLIC_SIGNUP=1. Sign-in, recovery, beta invites, and Admin store reviewers stay available.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v0.8.233</strong> <span class="release-patch__date">2026-12-02</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Android Activity → Sync all includes connected Health Connect (including Health Connect–only diaries) and refreshes Home Steps Today after upload.</li>
+              <li>Harden cost-schema race test against SQLITE_BUSY during concurrent cold init (CI flake).</li>
+            </ul>
+          </details>
+          <details class="release-patch">
             <summary><strong>v0.8.232</strong> <span class="release-patch__date">2026-12-02</span></summary>
             <ul class="release-card__list release-card__list--patch">
               <li>Shared customer signup and sign-in: verify email, authenticator app, recovery codes, and a per-device PIN. Admin can create and revoke separate Apple and Google store reviewer accounts with synthetic diaries.</li>
             </ul>
           </details>
-          <details class="release-patch" open>
+          <details class="release-patch">
             <summary><strong>v0.8.231</strong> <span class="release-patch__date">2026-12-02</span></summary>
             <ul class="release-card__list release-card__list--patch">
               <li>Home desktop typing keeps the focused food Review button after meal Add opened that same screen everywhere.</li>
@@ -1860,8 +1935,8 @@
       </aside>
     </main>
     <div id="help-shell-footer"></div>
-    <script src="../js/extensions.js?v=1.1.0-phase2-mx6ltzn1" defer></script>
-    <script src="../js/version-update.js?v=1.1.0-phase2-mx6ltzn1" defer></script>
-    <script src="../js/shell.js?v=1.1.0-phase2-mx6ltzn1" data-page="release" data-lang="en" data-base="../" data-file="docs/release-notes.html" data-updated="2026-09-04" defer></script>
+    <script src="../js/extensions.js?v=1.1.0-phase2-mx8u9mbt" defer></script>
+    <script src="../js/version-update.js?v=1.1.0-phase2-mx8u9mbt" defer></script>
+    <script src="../js/shell.js?v=1.1.0-phase2-mx8u9mbt" data-page="release" data-lang="en" data-base="../" data-file="docs/release-notes.html" data-updated="2026-09-04" defer></script>
   </body>
 </html>
