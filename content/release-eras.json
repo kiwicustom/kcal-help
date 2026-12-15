@@ -2,9 +2,20 @@
   "intro": "kCal Buddy by version line. The current era shows tester-facing patches; closed eras keep the main idea only.",
   "eras": [
     {
+      "version": "1.0.x",
+      "name": "KCAL.LOL · Internal testing",
+      "status": "current",
+      "oneLiner": "Check your diary, review meals and explore your balance.",
+      "highlights": [
+        "BETA and main apps keep separate diaries",
+        "Review and apply settings changes",
+        "Daily Burn waits for enough recent records"
+      ]
+    },
+    {
       "version": "0.8.x",
       "name": "Together",
-      "status": "current",
+      "status": "closed",
       "oneLiner": "How do we improve together?",
       "highlights": [
         "Spaces and shared challenges",
