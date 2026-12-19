@@ -18,19 +18,19 @@
     <meta name="twitter:description" content="What shipped recently in kCal Buddy — public highlights." />
     <meta name="twitter:image" content="https://help.kcal.lol/assets/brand/kcal-buddy-192.png" />
     <meta name="kcal:docs-version" content="1.1.0-phase2" />
-    <meta name="kcal:app-version" content="1.0.8" />
+    <meta name="kcal:app-version" content="1.0.39" />
     <meta name="kcal:updated" content="2026-09-04" />
-    <meta name="kcal:asset-ver" content="1.1.0-phase2-mxp1k8sv" />
+    <meta name="kcal:asset-ver" content="1.1.0-phase2-mxupz785" />
     <meta http-equiv="Cache-Control" content="no-cache, max-age=0, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <link rel="icon" href="../assets/brand/kcal-mark-64.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@450;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../css/tokens.css?v=1.1.0-phase2-mxp1k8sv" />
-    <link rel="stylesheet" href="../css/shell.css?v=1.1.0-phase2-mxp1k8sv" />
-    <link rel="stylesheet" href="../css/help.css?v=1.1.0-phase2-mxp1k8sv" />
-    <link rel="stylesheet" href="../css/academy.css?v=1.1.0-phase2-mxp1k8sv" />
+    <link rel="stylesheet" href="../css/tokens.css?v=1.1.0-phase2-mxupz785" />
+    <link rel="stylesheet" href="../css/shell.css?v=1.1.0-phase2-mxupz785" />
+    <link rel="stylesheet" href="../css/help.css?v=1.1.0-phase2-mxupz785" />
+    <link rel="stylesheet" href="../css/academy.css?v=1.1.0-phase2-mxupz785" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://help.kcal.lol/#website","name":"kCal Buddy Help Platform","url":"https://help.kcal.lol","publisher":{"@id":"https://help.kcal.lol/#org"},"potentialAction":{"@type":"SearchAction","target":"https://help.kcal.lol/help/index.html?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://help.kcal.lol/#org","name":"kiwicustom GmbH","url":"https://kcal.lol","logo":"https://help.kcal.lol/assets/brand/kcal-mark-64.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://help.kcal.lol/index.html"},{"@type":"ListItem","position":2,"name":"Release Notes","item":"https://help.kcal.lol/docs/release-notes.html"}]}]}</script>
   </head>
   <body data-pillar="docs" data-page-id="release-notes">
@@ -55,13 +55,154 @@
         <p class="release-card__detail-label">Patch notes (this era)</p>
         <div class="release-patches">
           <details class="release-patch" open>
-            <summary><strong>v1.0.8</strong> <span class="release-patch__date">2026-12-15</span></summary>
+            <summary><strong>v1.0.39</strong> <span class="release-patch__date">2026-12-19</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Complimentary PRO lets invited friends, family and selected testers use all PRO features without a purchase. Removing complimentary access keeps your diary and any paid subscription intact.</li>
-              <li>Food Review, meal photos, Buddy Analysis, Voice and Chat now use the same PRO access check.</li>
+              <li>Connect BETA can use the signed-in ChatGPT consent path. An existing adult profile ticks an unchecked 18+ box and authorizes. A valid approval skips the box. Missing age data stays unverified. Teens still need guardian permission. The confirmation is self-declaration, not independent age verification. Default BETA invite Connect stays available unless the signed-in flag is enabled.</li>
             </ul>
           </details>
           <details class="release-patch" open>
+            <summary><strong>v1.0.28</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Your Balance uses consistent food-day counts and one main sleep per wake date. It reconciles mirrored workouts across connected sources for both the review and its comparison, without modifying diary records.</li>
+            </ul>
+          </details>
+          <details class="release-patch" open>
+            <summary><strong>v1.0.27</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Your Balance sends only the diary data needed for the review and compresses larger requests. Large reviews can recover a missing upload receipt. Unexpected failures show recovery guidance and trigger a technical report without diary contents.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.26</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Saves diary days and their sync records together, including bulk restores. Prevents a concurrent save from skipping an earlier weight during sync.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.25</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Includes the shared scale reader in the server image. The failed 1.0.24 server build never deployed.</li>
+              <li>Counts connected measurements once per day, connects missing Progress dates with dotted lines and restores the Buddy greeting during automatic sign-in.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.24</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Daily Burn counts genuine connected scale measurements once per day and excludes copied weights.</li>
+              <li>Progress connects gaps with dotted lines while keeping missing values out of calculations.</li>
+              <li>The Buddy greeting stays visible during automatic sign-in. PIN prompts and recovery remain available when needed.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.23</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Oura keeps overnight sleep context without adding an extra copy of the previous night. Repeated imports preserve existing timeline IDs and a failed write rolls back the batch.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.22</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Home avoids repeated work when reopening and switching dates. Weekly and monthly Foodiary views can recover missing food entries without visiting each day.</li>
+              <li>An undone supplement dose stays unchecked after sync.</li>
+              <li>A cancelled request waiting in the API queue no longer blocks the next request.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.21</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Search for foods in Finnish, English or German regardless of the app language. For example, typing Riisipuuro in English mode now brings up Finnish rice porridge recipes.</li>
+              <li>Food search better distinguishes simple foods from dishes that include them. Check the recipe and portion before saving.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.20</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Rice porridge stays in Food. Changing a portion recalculates nutrition from the food's reference values.</li>
+              <li>Edit an entry to switch between Food and Drinks and choose the correct meal without adding a second entry.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.19</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Reopen the diary sooner and switch between populated days with less repeated work.</li>
+              <li>Retry interrupted Android sign-in checks while keeping the privacy lock and PIN.</li>
+              <li>Restore missing supplement routines and show immediate feedback on dose and removal taps.</li>
+              <li>Show charts first in Progress and expand detailed records on demand.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.18</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Retry interrupted sign-in checks on return while keeping the privacy lock and PIN.</li>
+              <li>Show cached Home days promptly and protect newer edits during refresh.</li>
+              <li>Restore missing supplement routines and show immediate feedback on taps and removals.</li>
+              <li>Show Progress trends first, with detailed records available on request.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.17</strong> <span class="release-patch__date">2026-12-16</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Let Oura import again after an earlier sync has completed. Concurrent requests still share one import.</li>
+              <li>Refresh Activity after the server confirms the new sync. Keep follow-up health summaries current on repeated imports.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.16</strong> <span class="release-patch__date">2026-12-16</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Carry all five HOTFIX #2 changes forward unchanged. Use verified mirror images in GitHub Actions after Docker Hub rate-limited the BETA runners.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.15</strong> <span class="release-patch__date">2026-12-16</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Check Day 1 on a fresh diary and verify established users can open The Method from Menu.</li>
+              <li>Include all five HOTFIX #2 changes from the 1.0.14 candidate. Its browser check stopped deployment.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.14</strong> <span class="release-patch__date">2026-12-16</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Restore existing supplement routines and history on a new device while protecting offline edits.</li>
+              <li>Reserve the optional Home invitation for new diaries. Open The Method anytime from Menu.</li>
+              <li>Open + on tap. Hold for shortcut choices. Repeated taps no longer log anything.</li>
+              <li>Reuse diary history when returning to Home and refresh it when records change.</li>
+              <li>Return Oura consent to the app that started it, even when both apps are installed.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.11</strong> <span class="release-patch__date">2026-12-16</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>2026-12-16 · Constitution v1.3 tightens regression, device and channel evidence under LAWs 3, 9 and 17. Added Water and Drinks checks. All six counting cases passed locally.</li>
+              <li>Keep plain water and drinks separate in the daily log. Only food counts toward meals. Beverage calories still count once.</li>
+              <li>Distinguish BETA with a purple app icon, loading screen and header badge.</li>
+              <li>Scroll through all seven Progress sections without opening each one separately.</li>
+              <li>Show Oura Connect when the server allows new connections.</li>
+              <li>Keep the existing Connect save tools for explicitly authorized accounts and retain the customer access grant details in Mission Control.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.10</strong> <span class="release-patch__date">2026-12-15</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Choose whether ChatGPT can save meals directly to Foodiary when connecting an eligible diary. Existing connections keep read access. Reconnect and opt in to enable saving.</li>
+              <li>Sign in to Connect with an email code on the main app or paste the full invitation link on BETA.</li>
+              <li>Give eligible friends, family and testers complimentary PRO in Mission Control without creating a paid subscription.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.9</strong> <span class="release-patch__date">2026-12-15</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Paste the full invitation link or just the key when connecting an eligible diary to kcal.lol Connect.</li>
+              <li>Keep complimentary PRO and Food Review access when using the updated Connect sign-in.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.8</strong> <span class="release-patch__date">2026-12-15</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>Give Friends &amp; Family or selected BETA testers complimentary PRO from Mission Control. Removing a grant keeps paid subscriptions and diary entries intact.</li>
+              <li>Keep Connect and the shared access checks for Food Review, meal photos, Buddy Analysis, Voice and Chat in one release.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
             <summary><strong>v1.0.7</strong> <span class="release-patch__date">2026-12-15</span></summary>
             <ul class="release-card__list release-card__list--patch">
               <li>Approved BETA testers and paying members get Buddy Analysis, Food Review, Voice and Chat without a separate upgrade.</li>
@@ -72,7 +213,7 @@
               <li>Show a personal Daily Burn and its planning targets once recent diary evidence supports the estimate.</li>
             </ul>
           </details>
-          <details class="release-patch" open>
+          <details class="release-patch">
             <summary><strong>v1.0.1</strong> <span class="release-patch__date">2026-12-14</span></summary>
             <ul class="release-card__list release-card__list--patch">
               <li>Internal v1.0 candidate for Play Internal and TestFlight. Supersedes the undistributed 1.0.0 candidate.</li>
@@ -193,8 +334,8 @@
       </aside>
     </main>
     <div id="help-shell-footer"></div>
-    <script src="../js/extensions.js?v=1.1.0-phase2-mxp1k8sv" defer></script>
-    <script src="../js/version-update.js?v=1.1.0-phase2-mxp1k8sv" defer></script>
-    <script src="../js/shell.js?v=1.1.0-phase2-mxp1k8sv" data-page="release" data-lang="en" data-base="../" data-file="docs/release-notes.html" data-updated="2026-09-04" defer></script>
+    <script src="../js/extensions.js?v=1.1.0-phase2-mxupz785" defer></script>
+    <script src="../js/version-update.js?v=1.1.0-phase2-mxupz785" defer></script>
+    <script src="../js/shell.js?v=1.1.0-phase2-mxupz785" data-page="release" data-lang="en" data-base="../" data-file="docs/release-notes.html" data-updated="2026-09-04" defer></script>
   </body>
 </html>

@@ -2,6 +2,9 @@
   "$schemaNote": "SSOT for Help screenshot CI — see docs/product/DOCUMENTATION-LAW.md",
   "outDir": "help-site/assets/screenshots",
   "required": [
+    "home-method-en.png",
+    "home-method-fi.png",
+    "home-method-de.png",
     "home-overview.png",
     "home-budget.png",
     "home-quick-actions.png",
@@ -10,6 +13,9 @@
     "home-beginner-metric.png"
   ],
   "catalog": [
+    "home-method-en.png",
+    "home-method-fi.png",
+    "home-method-de.png",
     "home-overview.png",
     "home-budget.png",
     "home-buddy-panel.png",
