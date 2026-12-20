@@ -1,0 +1,26 @@
+{
+  "$schemaNote": "Required reviewer and Help assets. publish-help-site.sh and CI fail closed if any entry is missing or altered.",
+  "assets": [
+    {
+      "path": "review/kcal-connect-review.mp4",
+      "url": "https://help.kcal.lol/review/kcal-connect-review.mp4",
+      "contentType": "video/mp4",
+      "bytes": 12296755,
+      "sha256": "c4a1f58cb5c3c6713a61642685f4e5f9715b2b3afbc3f68d4f6ac07baac2c4f4",
+      "gitBlob": "cf50be7d4f30c97f0bb983e88518d5e5744a93e9"
+    }
+  ],
+  "pages": [
+    "index.html",
+    "docs/release-notes.html",
+    "nav.html",
+    "search.html",
+    "de/index.html",
+    "fi/index.html",
+    "version.json",
+    "CNAME"
+  ],
+  "liveSkip": [
+    "CNAME"
+  ]
+}
