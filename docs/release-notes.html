@@ -18,19 +18,19 @@
     <meta name="twitter:description" content="What shipped recently in kCal Buddy — public highlights." />
     <meta name="twitter:image" content="https://help.kcal.lol/assets/brand/kcal-buddy-192.png" />
     <meta name="kcal:docs-version" content="1.1.0-phase2" />
-    <meta name="kcal:app-version" content="1.0.41" />
+    <meta name="kcal:app-version" content="1.0.42" />
     <meta name="kcal:updated" content="2026-09-04" />
-    <meta name="kcal:asset-ver" content="1.1.0-phase2-mxvq7937" />
+    <meta name="kcal:asset-ver" content="1.1.0-phase2-mxvvffdi" />
     <meta http-equiv="Cache-Control" content="no-cache, max-age=0, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <link rel="icon" href="../assets/brand/kcal-mark-64.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@450;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../css/tokens.css?v=1.1.0-phase2-mxvq7937" />
-    <link rel="stylesheet" href="../css/shell.css?v=1.1.0-phase2-mxvq7937" />
-    <link rel="stylesheet" href="../css/help.css?v=1.1.0-phase2-mxvq7937" />
-    <link rel="stylesheet" href="../css/academy.css?v=1.1.0-phase2-mxvq7937" />
+    <link rel="stylesheet" href="../css/tokens.css?v=1.1.0-phase2-mxvvffdi" />
+    <link rel="stylesheet" href="../css/shell.css?v=1.1.0-phase2-mxvvffdi" />
+    <link rel="stylesheet" href="../css/help.css?v=1.1.0-phase2-mxvvffdi" />
+    <link rel="stylesheet" href="../css/academy.css?v=1.1.0-phase2-mxvvffdi" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://help.kcal.lol/#website","name":"kCal Buddy Help Platform","url":"https://help.kcal.lol","publisher":{"@id":"https://help.kcal.lol/#org"},"potentialAction":{"@type":"SearchAction","target":"https://help.kcal.lol/help/index.html?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://help.kcal.lol/#org","name":"kiwicustom GmbH","url":"https://kcal.lol","logo":"https://help.kcal.lol/assets/brand/kcal-mark-64.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://help.kcal.lol/index.html"},{"@type":"ListItem","position":2,"name":"Release Notes","item":"https://help.kcal.lol/docs/release-notes.html"}]}]}</script>
   </head>
   <body data-pillar="docs" data-page-id="release-notes">
@@ -55,54 +55,71 @@
         <p class="release-card__detail-label">Patch notes (this era)</p>
         <div class="release-patches">
           <details class="release-patch" open>
-            <summary><strong>v1.0.41</strong> <span class="release-patch__date">2026-12-20</span></summary>
+            <summary><strong>v1.0.42</strong> <span class="release-patch__date">2026-12-20</span></summary>
             <ul class="release-card__list release-card__list--patch">
               <li>Connect now returns a stable authenticated profile for each token so ChatGPT can keep two signed-in accounts apart. Diary reads and writes stay bound to the token owner.</li>
+              <li>Connect PROD keeps adult age confirmation on the ChatGPT consent screen. An existing adult profile ticks an unchecked 18+ box and authorizes. A valid approval skips the box. Missing age data stays unverified. Teens still need guardian permission. The confirmation is self-declaration, not independent age verification.</li>
             </ul>
           </details>
           <details class="release-patch" open>
-            <summary><strong>v1.0.40</strong> <span class="release-patch__date">2026-12-19</span></summary>
+            <summary><strong>v1.0.38</strong> <span class="release-patch__date">2026-12-19</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>The isolated Connect BETA candidate binds the Postgres acceptance fixture to an adult approval before issuing a grant.</li>
+              <li>Connect requires verified local digital consent eligibility in addition to guardian approval for teens. Previous teen permissions without that check cannot be used.</li>
             </ul>
           </details>
           <details class="release-patch" open>
-            <summary><strong>v1.0.39</strong> <span class="release-patch__date">2026-12-19</span></summary>
+            <summary><strong>v1.0.37</strong> <span class="release-patch__date">2026-12-19</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Connect BETA can use the signed-in ChatGPT consent path. An existing adult profile ticks an unchecked 18+ box and authorizes. A valid approval skips the box. Missing age data stays unverified. Teens still need guardian permission. The confirmation is self-declaration, not independent age verification. Default BETA invite Connect stays available unless the signed-in flag is enabled.</li>
+              <li>Connect now requires age verification and renewed permission to share health data. Teens need verified guardian consent and can share sleep dates and durations only.</li>
+              <li>Connect technical audit logs omit saved values and support 30-day retention.</li>
             </ul>
           </details>
           <details class="release-patch">
-            <summary><strong>v1.0.28</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <summary><strong>v1.0.36</strong> <span class="release-patch__date">2026-12-19</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Your Balance uses consistent food-day counts and one main sleep per wake date. It reconciles mirrored workouts across connected sources for both the review and its comparison, without modifying diary records.</li>
+              <li>Connect counts each recorded sleep date once. Charts and averages use the longest valid sleep on that date. All individual logs remain available.</li>
             </ul>
           </details>
           <details class="release-patch">
-            <summary><strong>v1.0.27</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <summary><strong>v1.0.35</strong> <span class="release-patch__date">2026-12-19</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Your Balance sends only the diary data needed for the review and compresses larger requests. Large reviews can recover a missing upload receipt. Unexpected failures show recovery guidance and trigger a technical report without diary contents.</li>
+              <li>Connect accepts the public plugin dashboard’s sign-in request and preserves the selected diary and consent through refresh.</li>
             </ul>
           </details>
           <details class="release-patch">
-            <summary><strong>v1.0.26</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <summary><strong>v1.0.34</strong> <span class="release-patch__date">2026-12-19</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Saves diary days and their sync records together, including bulk restores. Prevents a concurrent save from skipping an earlier weight during sync.</li>
+              <li>kcal.lol Connect tells ChatGPT when saving a weight can replace a reading for the same day.</li>
             </ul>
           </details>
           <details class="release-patch">
-            <summary><strong>v1.0.25</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <summary><strong>v1.0.33</strong> <span class="release-patch__date">2026-12-18</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Includes the shared scale reader in the server image. The failed 1.0.24 server build never deployed.</li>
-              <li>Counts connected measurements once per day, connects missing Progress dates with dotted lines and restores the Buddy greeting during automatic sign-in.</li>
+              <li>A meal save uses the Connect write consent. A missing paid plan no longer blocks food after the customer has allowed saves.</li>
             </ul>
           </details>
           <details class="release-patch">
-            <summary><strong>v1.0.24</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <summary><strong>v1.0.32</strong> <span class="release-patch__date">2026-12-18</span></summary>
             <ul class="release-card__list release-card__list--patch">
-              <li>Daily Burn counts genuine connected scale measurements once per day and excludes copied weights.</li>
-              <li>Progress connects gaps with dotted lines while keeping missing values out of calculations.</li>
-              <li>The Buddy greeting stays visible during automatic sign-in. PIN prompts and recovery remain available when needed.</li>
+              <li>Saving a meal from ChatGPT accepts an omitted note sent as null, and each save is listed once.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.31</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>The ChatGPT login challenge offers connect.read and connect.write. The save box still starts unchecked, and a read-only grant still cannot save.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.30</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>ChatGPT can read the Connect tool list before it presents a token. Calling a tool still requires the signed-in account. A read-only connection cannot save.</li>
+            </ul>
+          </details>
+          <details class="release-patch">
+            <summary><strong>v1.0.29</strong> <span class="release-patch__date">2026-12-18</span></summary>
+            <ul class="release-card__list release-card__list--patch">
+              <li>ChatGPT Connect can sign in as another account without replacing the Buddy session. Saves stay off until that box is checked, and the box covers meals, weight, exercise, and sleep.</li>
             </ul>
           </details>
           <details class="release-patch">
@@ -346,8 +363,8 @@
       </aside>
     </main>
     <div id="help-shell-footer"></div>
-    <script src="../js/extensions.js?v=1.1.0-phase2-mxvq7937" defer></script>
-    <script src="../js/version-update.js?v=1.1.0-phase2-mxvq7937" defer></script>
-    <script src="../js/shell.js?v=1.1.0-phase2-mxvq7937" data-page="release" data-lang="en" data-base="../" data-file="docs/release-notes.html" data-updated="2026-09-04" defer></script>
+    <script src="../js/extensions.js?v=1.1.0-phase2-mxvvffdi" defer></script>
+    <script src="../js/version-update.js?v=1.1.0-phase2-mxvvffdi" defer></script>
+    <script src="../js/shell.js?v=1.1.0-phase2-mxvvffdi" data-page="release" data-lang="en" data-base="../" data-file="docs/release-notes.html" data-updated="2026-09-04" defer></script>
   </body>
 </html>
